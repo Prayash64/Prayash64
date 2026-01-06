@@ -41,9 +41,19 @@ Frontended development
 
  📫 Connect With Me
  
-💼 LinkedIn: https://www.linkedin.com/in/prayash-bhattarai-a54957259/
+💼 ### 🔗 Connect with me
 
-🧑‍💻 GitHub: github.com/Prayash64
+### 🔗 Connect with me
+
+### 🔗 Connect with me
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/prayash-bhattarai-a54957259/)  
+
+[![Instagram](https://img.shields.io/badge/Instagram-black?logo=instagram&logoColor=white)](https://www.instagram.com/prayashbhattarai64/)  
+
+[![Facebook](https://img.shields.io/badge/Facebook-4267B2?logo=facebook&logoColor=white)](https://www.facebook.com/prayash.bhattarai.75)  
+
+[![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:prayashbhattarai64@gmail.com)
 
 
 
